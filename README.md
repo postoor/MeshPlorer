@@ -73,7 +73,7 @@ docker compose up -d
 
 ## 設定
 
-編輯 `data/meshplorer-gateway/configs/config.json` 來設定機器人參數。
+編輯 `data/meshplorer-gateway/configs/config.yml` 來設定機器人參數。
 
 **主要設定項目**：
 - 工作頻道和加密金鑰
